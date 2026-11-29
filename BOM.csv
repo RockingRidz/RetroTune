@@ -1,13 +1,16 @@
-Item,Qty,Supplier,Cost/item,Total Cost,link
-1,1,KTRON,$0.00,$0.00,
-2,1,FlyRobo,$0.00,$0.00,
-3,1,Devanture,$0.00,$0.00,
-4,1,Rajiv Electronics,$0.00,$0.00,
-5,1,Mouser,$0.00,$0.00,
-6,1,AliExpress,$0.00,$0.00,
-7,1,Adafruit,$0.00,$0.00,
-8,2,DigiKey,$0.00,$0.00,
-9,2,DigiKey,$0.00,$0.00,
-10,1,Amazon,$0.00,$0.00,
-11,1,Bambu Lab,$4.00,$4.00,https://robu.in/cart/
-Estimated total shipping,1,,,$2.00,
+Item,Qty,Description,Unit Price INR,Total INR,Buying Link
+"ESP32-C3 Super Mini, controller",1,"controller",254,254.00,https://robocraze.com/products/esp32-c3-super-mini-development-board-unsoldered
+"SH1106 OLED, display",1,"display",399,399.00,https://robu.in/product/128x64-i2c-communication-interface-oled-display/
+"Analog thumb joystick, input",1,"input",80,80.00,https://vishaworld.com/products/analog-thumb-joystick-module
+"DFPlayer Mini, MP3 decoder",1,"MP3 decoder",95,95.00,https://robocraze.com/products/dfplayer-mini-mp3-module
+"16 GB microSD, audio storage",1,"audio storage",412,412.00,https://robocraze.com/products/san-disk-16gb-micro-sd-sdhc-memory-card
+"3.5 mm jack breakout, headphones",1,"headphones",29,29.00,https://robu.in/product/cjmcu-trrs-3-5mm-audio-mp3-stereo-headphones-video-microphone-interface-module/
+"Protected 1000 mAh cell, power",1,"power",205,205.00,https://robocraze.com/products/3-7v-1000mah-li-ion-battery
+"TP4056 charger, battery charging",1,"battery charging",26,26.00,https://robocraze.com/products/tp4056-lithium-battery-charging-board
+"MT3608 boost, 5 V supply",1,"5 V supply",40,40.00,https://robocraze.com/products/mt3608-dc-dc-boost-module-2v-24v
+"Slide switch, power control",1,"power control",41,41.00,https://robu.in/product/__trashed-237/
+"M2 inserts, 10 pack, case threads",1,"10 pack, case threads",45,45.00,https://robu.in/product/m2-x-4-mm-brass-insert/
+"M2 screws, 10 pack, case and retainers",1,"10 pack, case and retainers",74,74.00,https://robu.in/product/m2-x-8mm-socket-button-head-cap-allen-ss-304-screw-dia-2mm-length-8mm-10-pcs/
+"Jumper wires, 40 pack, connections",1,"40 pack, connections",49,49.00,https://robu.in/product-category/dupont-cable/
+"1 kohm resistor, UART series protection",1,"UART series protection",0.35,0.35,https://robu.in/product/1k-ohm-1-8w-through-hole-resistor-pack-of-5000/
+"PLA+, 150 g allocation, enclosure",1,"150 g allocation, enclosure",105,105.00,https://robu.in/product-category/numakers-pla-filaments/
