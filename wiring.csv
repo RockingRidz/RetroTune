@@ -1,0 +1,24 @@
+From,To,Signal,Note
+Battery +,TP4056 B+,cell positive,Verify polarity
+Battery -,TP4056 B-,cell negative,Use a protected cell with connector
+TP4056 OUT+,Slide switch input,protected output,Device off during charging
+Slide switch output,5V boost IN+,switched battery,Verify switch terminals
+TP4056 OUT-,5V boost IN-,ground,Common ground
+5V boost OUT+,ESP32-C3 5V pin,regulated 5V,Confirm board pinout
+5V boost OUT+,DFPlayer VCC,regulated 5V,Confirm module supply
+5V boost OUT-,ESP32-C3 GND,ground,Common ground
+5V boost OUT-,DFPlayer GND,ground,Common ground
+ESP32-C3 3V3,OLED VCC,3.3V,Check display variant
+ESP32-C3 GND,OLED GND,ground,
+ESP32-C3 GPIO6,OLED SDA,I2C data,Verify chosen board
+ESP32-C3 GPIO7,OLED SCL,I2C clock,Verify chosen board
+ESP32-C3 3V3,Joystick VCC,3.3V,Keep ADC inputs below 3.3V
+ESP32-C3 GND,Joystick GND,ground,
+ESP32-C3 GPIO0,Joystick VRx,ADC X,
+ESP32-C3 GPIO1,Joystick VRy,ADC Y,
+ESP32-C3 GPIO3,Joystick SW,button,Enable pull-up
+ESP32-C3 GPIO4,1k resistor then DFPlayer RX,UART TX,Series resistor
+DFPlayer TX,ESP32-C3 GPIO5,UART RX,Common ground
+DFPlayer DAC_L,Jack tip,left audio,Do not use SPK outputs
+DFPlayer DAC_R,Jack ring 1,right audio,Do not use SPK outputs
+DFPlayer GND,Jack sleeve,headphone ground,Verify breakout contact mapping
