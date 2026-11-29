@@ -1,16 +1,17 @@
-Item,Qty,Supplier,Cost/item,Total Cost,link,Description,Unit Price INR
-"ESP32-C3 Super Mini, controller",1,robocraze.com,$2.73,$2.73,https://robocraze.com/products/esp32-c3-super-mini-development-board-unsoldered,"controller",254
-"SH1106 OLED, display",1,robu.in,$4.29,$4.29,https://robu.in/product/128x64-i2c-communication-interface-oled-display/,"display",399
-"Analog thumb joystick, input",1,vishaworld.com,$0.86,$0.86,https://vishaworld.com/products/analog-thumb-joystick-module,"input",80
-"DFPlayer Mini, MP3 decoder",1,robocraze.com,$1.02,$1.02,https://robocraze.com/products/dfplayer-mini-mp3-module,"MP3 decoder",95
-"16 GB microSD, audio storage",1,robocraze.com,$4.43,$4.43,https://robocraze.com/products/san-disk-16gb-micro-sd-sdhc-memory-card,"audio storage",412
-"3.5 mm jack breakout, headphones",1,robu.in,$0.31,$0.31,https://robu.in/product/cjmcu-trrs-3-5mm-audio-mp3-stereo-headphones-video-microphone-interface-module/,"headphones",29
-"Protected 1000 mAh cell, power",1,robocraze.com,$2.20,$2.20,https://robocraze.com/products/3-7v-1000mah-li-ion-battery,"power",205
-"TP4056 charger, battery charging",1,robocraze.com,$0.28,$0.28,https://robocraze.com/products/tp4056-lithium-battery-charging-board,"battery charging",26
-"MT3608 boost, 5 V supply",1,robocraze.com,$0.43,$0.43,https://robocraze.com/products/mt3608-dc-dc-boost-module-2v-24v,"5 V supply",40
-"Slide switch, power control",1,robu.in,$0.44,$0.44,https://robu.in/product/__trashed-237/,"power control",41
-"M2 inserts, 10 pack, case threads",1,robu.in,$0.48,$0.48,https://robu.in/product/m2-x-4-mm-brass-insert/,"10 pack, case threads",45
-"M2 screws, 10 pack, case and retainers",1,robu.in,$0.80,$0.80,https://robu.in/product/m2-x-8mm-socket-button-head-cap-allen-ss-304-screw-dia-2mm-length-8mm-10-pcs/,"10 pack, case and retainers",74
-"Jumper wires, 40 pack, connections",1,robu.in,$0.53,$0.53,https://robu.in/product-category/dupont-cable/,"40 pack, connections",49
-"1 kohm resistor, UART series protection",1,robu.in,$0.01,$0.01,https://robu.in/product/1k-ohm-1-8w-through-hole-resistor-pack-of-5000/,"UART series protection",0.35
-"PLA+, 150 g allocation, enclosure",1,robu.in,$1.13,$1.13,https://robu.in/product-category/numakers-pla-filaments/,"150 g allocation, enclosure",105
+Item,Qty,Supplier,Cost/item,Total Cost,link
+"ESP32-C3 Super Mini, controller",1,robocraze.com,$2.73,$2.73,https://robocraze.com/products/esp32-c3-super-mini-development-board-unsoldered
+"SH1106 OLED, display",1,robu.in,$4.29,$4.29,https://robu.in/product/128x64-i2c-communication-interface-oled-display/
+"Analog thumb joystick, input",1,vishaworld.com,$0.86,$0.86,https://vishaworld.com/products/analog-thumb-joystick-module
+"DFPlayer Mini, MP3 decoder",1,robocraze.com,$1.02,$1.02,https://robocraze.com/products/dfplayer-mini-mp3-module
+"16 GB microSD, audio storage",1,robocraze.com,$4.43,$4.43,https://robocraze.com/products/san-disk-16gb-micro-sd-sdhc-memory-card
+"3.5 mm jack breakout, headphones",1,robu.in,$0.31,$0.31,https://robu.in/product/cjmcu-trrs-3-5mm-audio-mp3-stereo-headphones-video-microphone-interface-module/
+"Protected 1000 mAh cell, power",1,robocraze.com,$2.20,$2.20,https://robocraze.com/products/3-7v-1000mah-li-ion-battery
+"TP4056 charger, battery charging",1,robocraze.com,$0.28,$0.28,https://robocraze.com/products/tp4056-lithium-battery-charging-board
+"MT3608 boost, 5 V supply",1,robocraze.com,$0.43,$0.43,https://robocraze.com/products/mt3608-dc-dc-boost-module-2v-24v
+"Slide switch, power control",1,robu.in,$0.44,$0.44,https://robu.in/product/__trashed-237/
+"M2 inserts, 10 pack, case threads",1,robu.in,$0.48,$0.48,https://robu.in/product/m2-x-4-mm-brass-insert/
+"M2 screws, 10 pack, case and retainers",1,robu.in,$0.80,$0.80,https://robu.in/product/m2-x-8mm-socket-button-head-cap-allen-ss-304-screw-dia-2mm-length-8mm-10-pcs/
+"Jumper wires, 40 pack, connections",1,robu.in,$0.53,$0.53,https://robu.in/product-category/dupont-cable/
+"1 kohm resistor, UART series protection",1,robu.in,$0.01,$0.01,https://robu.in/product/1k-ohm-1-8w-through-hole-resistor-pack-of-5000/
+"PLA+, 150 g allocation, enclosure",1,robu.in,$1.13,$1.13,https://robu.in/product-category/numakers-pla-filaments/
+Estimated total shipping,1,,,$2.00,
